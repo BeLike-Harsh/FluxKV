@@ -1,0 +1,25 @@
+# Binaries
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# Database persistence files
+*.aof
+*.rdb
+*.aof.tmp
+*.rdb.tmp
+
+# Go workspace file
+go.work
+go.work.sum
+
+# Temporary and IDE files
+.idea/
+.vscode/
+*.swp
+*~
+
+# macOS
+.DS_Store
